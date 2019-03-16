@@ -68,5 +68,5 @@ java Program
 ## Задание
 
 1. Установить JDK
-2. Изучить основы, базовые понятия ООП. Создание классов и объектов. [Можете посмотреть здесь](https://github.com/MarselSidikov/JavaItis9/blob/master/Themes/%23%2009.%20%D0%90%D0%A2%D0%94%20%D0%B8%20%D0%9E%D0%9E%D0%9F.md) и [здесь](https://github.com/MarselSidikov/JavaItis9/tree/master/Projects/19.%20OOP/src/ru/itis).
+2. Изучить основы, базовые понятия ООП. Создание классов и объектов. Можете посмотреть [здесь](https://github.com/MarselSidikov/JavaItis9/blob/master/Themes/%23%2009.%20%D0%90%D0%A2%D0%94%20%D0%B8%20%D0%9E%D0%9E%D0%9F.md) и [здесь](https://github.com/MarselSidikov/JavaItis9/tree/master/Projects/19.%20OOP/src/ru/itis).
 
